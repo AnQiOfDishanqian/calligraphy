@@ -1,3 +1,11 @@
+# <en_us>Exhibit</en_us><zh_cn>展示</zh_cn><zh_tw>展示</zh_tw>
+
+https://anqiofdishanqian.github.io/calligraphy/web/
+
+# <en_us>Code Structure</en_us><zh_cn>代码结构</zh_cn><zh_tw>程式碼結構</zh_tw>
+
+https://anqiofdishanqian.github.io/calligraphy/doc/
+
 # <en_us>Calligraphy Tool Instructions</en_us><zh_cn>书法工具说明</zh_cn><zh_tw>書法工具說明</zh_tw>
 
 ## <en_us>Fate origin</en_us><zh_cn>缘起</zh_cn><zh_tw>緣起</zh_tw>
@@ -15,10 +23,6 @@ According to her previous suggestions, upload github simultaneously and share it
 當時只是為了臨時解決問題，所以使用了 excel 等多種方式來輔助生成相應的 svg、html 等，界面也並不通用，操作有些繁瑣，近期她需要形成一整套教學體系，所以藉她生日即將來臨之際，特意優化這套代碼，提供更便捷的操作方式。
 根據她之前的建議，同步上傳 github，分享給需要的人們。
 </zh_tw>
-
-## Api
-
-https://anqiofdishanqian.github.io/calligraphy_doc/
 
 ## <en_us>Site</en_us><zh_cn>站点</zh_cn><zh_tw>站點</zh_tw>
 

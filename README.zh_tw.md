@@ -1,3 +1,11 @@
+# 展示
+
+https://anqiofdishanqian.github.io/calligraphy/web/
+
+# 程式碼結構
+
+https://anqiofdishanqian.github.io/calligraphy/doc/
+
 # 書法工具說明
 
 ## 緣起
@@ -6,18 +14,6 @@
 所以，之前我零零散散地為她寫了一些頁面，來幫助她排版、打印相應的書寫用紙。
 當時只是為了臨時解決問題，所以使用了 excel 等多種方式來輔助生成相應的 svg、html 等，界面也並不通用，操作有些繁瑣，近期她需要形成一整套教學體系，所以藉她生日即將來臨之際，特意優化這套代碼，提供更便捷的操作方式。
 根據她之前的建議，同步上傳 github，分享給需要的人們。
-
-## Api
-
-https://anqiofdishanqian.github.io/calligraphy_doc/
-
-## 站點
-
-http://edu.sonya.cc/calligraphy/
-
-http://edu.sonya.cc/是之前根據我的愛人的建議，將零零散散為孩子開發的各種陪伴學習、製作小手工等的工具合併成的一個站點。
-當時耗時大半年，可惜最後由於無法解決“不借助於後端生成臨時 pdf 文件，僅使用前端靜態代碼時，大部分手機瀏覽器既無法支持 blob 協議，又無法直接連接打印機進行打印”的問題，此站點僅限於電腦瀏覽器可使用。
-而今年換電腦時，沒留意到 github 雙重身份驗證必須保留 2FA 碼的規定，相應的兩個 github 賬戶全部無法找回——雖然都有記錄相應的賬號、密碼，甚至有留存電腦相應的 isa 文件，仍然無法找回，只好重新申請一個新的 github 賬號。
 
 ## 功能
 

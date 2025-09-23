@@ -1,3 +1,11 @@
+# Exhibit
+
+https://anqiofdishanqian.github.io/calligraphy/web/
+
+# Code Structure
+
+https://anqiofdishanqian.github.io/calligraphy/doc/
+
 # Calligraphy Tool Instructions
 
 ## Fate origin
@@ -6,18 +14,6 @@ My lover has been engaged in Chinese calligraphy training in recent years. She l
 So, I wrote some pages for her scatteredly to help her type and print the corresponding writing paper.
 At that time, she was just to solve the problem temporarily, so she used various methods such as excel to assist in generating corresponding svg, html, etc. The interface was not universal and the operation was a bit cumbersome. Recently, she needed to form a complete teaching system, so she took advantage of her birthday to specially optimize this set of codes to provide a more convenient operation method.
 According to her previous suggestions, upload github simultaneously and share it with people in need.
-
-## Api
-
-https://anqiofdishanqian.github.io/calligraphy_doc/
-
-## Site
-
-http://edu.sonya.cc/calligraphy/
-
-http://edu.sonya.cc/ is a site that combines various tools for accompanying learning, making small handicrafts and other scattered for children based on the suggestions of my lover.
-It took more than half a year at that time, but unfortunately, it was impossible to solve the problem of "if you do not use the backend to generate temporary PDF files and use only the front-end static code, most mobile browsers cannot support the blob protocol and cannot directly connect to the printer for printing". This site is only available to computer browsers.
-When changing the computer this year, I didn't notice that the 2FA code must be retained by github two-factor authentication. All the corresponding two github accounts cannot be retrieved. Although they have recorded the corresponding accounts and passwords, and even have the corresponding isa files stored on the computer, they still cannot be retrieved, so I had to apply for a new github account again.
 
 ## Function
 
