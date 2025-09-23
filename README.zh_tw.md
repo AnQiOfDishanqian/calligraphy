@@ -7,6 +7,10 @@
 當時只是為了臨時解決問題，所以使用了 excel 等多種方式來輔助生成相應的 svg、html 等，界面也並不通用，操作有些繁瑣，近期她需要形成一整套教學體系，所以藉她生日即將來臨之際，特意優化這套代碼，提供更便捷的操作方式。
 根據她之前的建議，同步上傳 github，分享給需要的人們。
 
+## Api
+
+https://anqiofdishanqian.github.io/calligraphy_doc/
+
 ## 站點
 
 http://edu.sonya.cc/calligraphy/
