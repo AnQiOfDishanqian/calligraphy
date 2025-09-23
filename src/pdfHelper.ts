@@ -177,11 +177,9 @@ export function saveAsPdf(isLandscape: boolean, paperSize: string, title: string
     printableArray.push(printableElement as HTMLElement);
   }
 
-  // <en_us>Array: canvas, used to remove the corresponding canvas after turning page elements into picture information.
- </en_us>
+  // <en_us>Array: canvas, used to remove the corresponding canvas after turning page elements into picture information.</en_us>
   // <zh_cn>数组：canvas，用于转页面元素到图片信息后移除相应canvas。</zh_cn>
-  // <zh_tw>數組：canvas，用於轉頁面元素到圖片信息後移除相應canvas。
- </zh_tw>
+  // <zh_tw>數組：canvas，用於轉頁面元素到圖片信息後移除相應canvas。</zh_tw>
   const canvasArray: Array<HTMLCanvasElement> = [];
 
   // <en_us>Array: pdf page data</en_us>

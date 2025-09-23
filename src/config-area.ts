@@ -476,11 +476,9 @@ function handleExport() {
 }
 exportButton.addEventListener('click', handleExport);
 
-// <en_us>Binding Event: Configuration file upload button value change event.
- parse the content of the uploaded configuration file and assign it to the config object, and further set the configuration area and editing area, generate reports, etc.</en_us>
+// <en_us>Binding Event: Configuration file upload button value change event.parse the content of the uploaded configuration file and assign it to the config object, and further set the configuration area and editing area, generate reports, etc.</en_us>
 // <zh_cn>绑定事件：配置文件上传按钮值改变事件。将所上传的配置文件的内容解析后赋值给config对象，并进一步设置配置区、编辑区，再生成报表等</zh_cn>
-// <zh_tw>綁定事件：配置文件上傳按鈕值改變事件。
-將所上傳的配置文件的內容解析後賦值給config對象，並進一步設置配置區、編輯區，再生成報表等</zh_tw>
+// <zh_tw>綁定事件：配置文件上傳按鈕值改變事件。將所上傳的配置文件的內容解析後賦值給config對象，並進一步設置配置區、編輯區，再生成報表等</zh_tw>
 bindImportByUploadingFileChangeEvent((newConfig: Config) => setConfig(newConfig));
 
 /**
