@@ -1,0 +1,69 @@
+Date : 2025-09-22 20:56:52
+Directory : d:\dishanqian\tech\ts\projects\calligraphy
+Total : 31 files,  3657 codes, 299 comments, 629 blanks, all 4585 lines
+
+Languages
++--------------------+------------+------------+------------+------------+------------+
+| language           | files      | code       | comment    | blank      | total      |
++--------------------+------------+------------+------------+------------+------------+
+| TypeScript         |         14 |      1,834 |        159 |        368 |      2,361 |
+| YAML               |          1 |        649 |          0 |        180 |        829 |
+| HTML               |          4 |        492 |         15 |         11 |        518 |
+| CSS                |          2 |        330 |         30 |         40 |        400 |
+| JavaScript         |          5 |        197 |         91 |         23 |        311 |
+| XML                |          2 |        110 |          0 |          2 |        112 |
+| JSON               |          1 |         22 |          0 |          1 |         23 |
+| JSON with Comments |          1 |         21 |          4 |          3 |         28 |
+| Markdown           |          1 |          2 |          0 |          1 |          3 |
++--------------------+------------+------------+------------+------------+------------+
+
+Directories
++--------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                                           | files      | code       | comment    | blank      | total      |
++--------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                                              |         31 |      3,657 |        299 |        629 |      4,585 |
+| . (Files)                                                                      |          7 |        961 |         14 |        195 |      1,170 |
+| dist                                                                           |          9 |        664 |        114 |         50 |        828 |
+| dist (Files)                                                                   |          4 |        467 |         23 |         27 |        517 |
+| dist\assets                                                                    |          5 |        197 |         91 |         23 |        311 |
+| public                                                                         |          2 |        220 |         15 |         21 |        256 |
+| src                                                                            |         13 |      1,812 |        156 |        363 |      2,331 |
++--------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++--------------------------------------------------------------------------------+--------------------+------------+------------+------------+------------+
+| filename                                                                       | language           | code       | comment    | blank      | total      |
++--------------------------------------------------------------------------------+--------------------+------------+------------+------------+------------+
+| d:\dishanqian\tech\ts\projects\calligraphy\README.md                           | Markdown           |          2 |          0 |          1 |          3 |
+| d:\dishanqian\tech\ts\projects\calligraphy\calligraphy.htm                     | HTML               |         35 |          1 |          4 |         40 |
+| d:\dishanqian\tech\ts\projects\calligraphy\calligraphyOuter.htm                | HTML               |        210 |          6 |          1 |        217 |
+| d:\dishanqian\tech\ts\projects\calligraphy\dist\assets\DPIHelper-RbqfQo3w.js   | JavaScript         |          1 |          0 |          1 |          2 |
+| d:\dishanqian\tech\ts\projects\calligraphy\dist\assets\calligraphy-DAV9-28F.js | JavaScript         |         91 |         76 |          1 |        168 |
+| d:\dishanqian\tech\ts\projects\calligraphy\dist\assets\index-BVkAbsXm.js       | JavaScript         |         97 |          3 |         19 |        119 |
+| d:\dishanqian\tech\ts\projects\calligraphy\dist\assets\index.es-BgJ5BdVr.js    | JavaScript         |          6 |         12 |          1 |         19 |
+| d:\dishanqian\tech\ts\projects\calligraphy\dist\assets\purify.es-aGzT-_H7.js   | JavaScript         |          2 |          0 |          1 |          3 |
+| d:\dishanqian\tech\ts\projects\calligraphy\dist\calligraphy.html               | HTML               |         36 |          1 |          4 |         41 |
+| d:\dishanqian\tech\ts\projects\calligraphy\dist\calligraphy.svg                | XML                |         55 |          0 |          1 |         56 |
+| d:\dishanqian\tech\ts\projects\calligraphy\dist\calligraphyOuter.css           | CSS                |        165 |         15 |         20 |        200 |
+| d:\dishanqian\tech\ts\projects\calligraphy\dist\index.html                     | HTML               |        211 |          7 |          2 |        220 |
+| d:\dishanqian\tech\ts\projects\calligraphy\package.json                        | JSON               |         22 |          0 |          1 |         23 |
+| d:\dishanqian\tech\ts\projects\calligraphy\pnpm-lock.yaml                      | YAML               |        649 |          0 |        180 |        829 |
+| d:\dishanqian\tech\ts\projects\calligraphy\public\calligraphy.svg              | XML                |         55 |          0 |          1 |         56 |
+| d:\dishanqian\tech\ts\projects\calligraphy\public\calligraphyOuter.css         | CSS                |        165 |         15 |         20 |        200 |
+| d:\dishanqian\tech\ts\projects\calligraphy\src\DPIHelper.ts                    | TypeScript         |         29 |          1 |          9 |         39 |
+| d:\dishanqian\tech\ts\projects\calligraphy\src\blobHelper.ts                   | TypeScript         |         24 |          1 |          5 |         30 |
+| d:\dishanqian\tech\ts\projects\calligraphy\src\calligraphy.ts                  | TypeScript         |         50 |          2 |          9 |         61 |
+| d:\dishanqian\tech\ts\projects\calligraphy\src\calligraphyOuterMessage.ts      | TypeScript         |         24 |          2 |          7 |         33 |
+| d:\dishanqian\tech\ts\projects\calligraphy\src\config-area.ts                  | TypeScript         |        957 |         33 |        174 |      1,164 |
+| d:\dishanqian\tech\ts\projects\calligraphy\src\config.ts                       | TypeScript         |        187 |         23 |         39 |        249 |
+| d:\dishanqian\tech\ts\projects\calligraphy\src\dateHelper.ts                   | TypeScript         |         24 |          3 |          9 |         36 |
+| d:\dishanqian\tech\ts\projects\calligraphy\src\edit-area.ts                    | TypeScript         |        292 |         52 |         55 |        399 |
+| d:\dishanqian\tech\ts\projects\calligraphy\src\imageHelper.ts                  | TypeScript         |         30 |          7 |          7 |         44 |
+| d:\dishanqian\tech\ts\projects\calligraphy\src\importHelper.ts                 | TypeScript         |         19 |          1 |          8 |         28 |
+| d:\dishanqian\tech\ts\projects\calligraphy\src\main.ts                         | TypeScript         |          4 |          1 |          3 |          8 |
+| d:\dishanqian\tech\ts\projects\calligraphy\src\messageBridge.ts                | TypeScript         |         27 |         15 |          9 |         51 |
+| d:\dishanqian\tech\ts\projects\calligraphy\src\pdfHelper.ts                    | TypeScript         |        145 |         15 |         29 |        189 |
+| d:\dishanqian\tech\ts\projects\calligraphy\tsconfig.json                       | JSON with Comments |         21 |          4 |          3 |         28 |
+| d:\dishanqian\tech\ts\projects\calligraphy\vite.config.ts                      | TypeScript         |         22 |          3 |          5 |         30 |
+| Total                                                                          |                    |      3,657 |        299 |        629 |      4,585 |
++--------------------------------------------------------------------------------+--------------------+------------+------------+------------+------------+

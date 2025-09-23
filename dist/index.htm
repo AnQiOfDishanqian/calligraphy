@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- https://svgsilh.com/zh/tag/%E4%B9%A6%E6%B3%95-4.html -->
+    <link rel="icon" type="image/svg+xml" href="./calligraphy.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>calligraphy</title>
+    <link rel="stylesheet" href="./calligraphyOuter.css" />
+    <!-- https://www.npmjs.com/package/jspdf -->
+    <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/3.0.3/jspdf.umd.min.js"></script> -->
+    <!-- <script src="http://html2canvas.hertzen.com/dist/html2canvas.min.js"></script> -->
+    <script type="module" crossorigin src="./assets/index-IxqQxEMn.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/DPIHelper-RbqfQo3w.js">
+  </head>
+  <body>
+    <div id="app">
+      <div id="page-subject">Calligraphy Tools</div>
+      <div id="preview-row">
+        <div id="preview-row-left">
+          <div id="iframe-preview-wrapper">
+            <iframe id="iframe-preview" src="./calligraphy.htm" frameborder="0"></iframe>
+          </div>
+        </div>
+        <div id="preview-row-right">
+          <!-- TODO 分封面、封底、目录前、目录、正文（分章）、正文后 -->
+          <div id="preview-row-catalog-area"></div>
+          <div id="edit-area">
+            <div id="edit-area-subject">编辑区</div>
+            <div class="edit-area-item">
+              <label>
+                项：
+                <select id="edit-item">
+                  <option disabled>Please select the item for editing:</option>
+                </select>
+              </label>
+            </div>
+            <div class="edit-area-item" id="edit-item-is-show-row">
+              <label>
+                <input type="checkbox" id="edit-item-is-show" />
+                显示
+              </label>
+            </div>
+            <div class="edit-area-item" id="edit-item-text-row">
+              <label>
+                文字：
+                <input type="input" id="edit-item-text" />
+              </label>
+            </div>
+            <div class="edit-area-item" id="edit-item-text-set-button-row1">
+              <label>预置</label>
+              <button type="button" class="edit-item-text-set-button">复　　习</button>
+              <button type="button" class="edit-item-text-set-button">在家练习</button>
+            </div>
+            <div class="edit-area-item" id="edit-item-text-set-button-row2">
+              <label>预置</label>
+              <button type="button" class="edit-item-text-set-button">课堂练习</button>
+              <button type="button" class="edit-item-text-set-button">课后作业</button>
+            </div>
+            <div class="edit-area-item" id="edit-item-date-kind-row">
+              <label>
+                类型：
+                <select id="edit-item-date-kind">
+                  <option disabled>Please select the kind of date:</option>
+                </select>
+              </label>
+            </div>
+            <div class="edit-area-item" id="edit-item-date-row">
+              <label>
+                日期：
+                <input type="date" id="edit-item-date" />
+              </label>
+            </div>
+            <div class="edit-area-item" id="edit-item-cell-row">
+              格子：
+              <label>
+                行：
+                <select id="edit-item-row-index"></select>
+              </label>
+              <label>
+                列：
+                <select id="edit-item-col-index"></select>
+              </label>
+            </div>
+            <div class="edit-area-item" id="edit-item-image-file-row">
+              <label>
+                图：
+                <input type="file" id="edit-item-image-file" />
+              </label>
+            </div>
+            <div class="edit-area-item" id="edit-item-image-row">
+              <label>
+                预览：
+                <img id="edit-item-image" src="" />
+              </label>
+            </div>
+            <div class="edit-area-item" id="edit-item-image-button-row">
+              <label>操作：</label>
+              <button type="button" id="edit-item-image-copy-button">复制</button>
+              <button type="button" id="edit-item-image-paste-button">粘贴</button>
+              <button type="button" id="edit-item-image-clear-button">清除</button>
+            </div>
+            <!-- <div class="edit-area-item"></div> -->
+          </div>
+        </div>
+      </div>
+      <div id="config-area">
+        <div class="config-item">
+          <span class="row-labels">类型</span>
+          <label>
+            <select id="artwork-kind">
+              <option disabled>Please select the kind:</option>
+            </select>
+          </label>
+          <label>
+            文件名：
+            <input type="input" id="filename" />
+          </label>
+        </div>
+        <div class="config-item">
+          <span class="row-labels">共用</span>
+          <label>
+            字色
+            <input type="color" id="font-color" />
+          </label>
+          <label>
+            外框线：
+            <input type="color" id="outer-border-color" />
+          </label>
+          <label>
+            内框线：
+            <input type="color" id="inner-border-color" />
+          </label>
+          <label>
+            边长：
+            <select id="size-length">
+              <option disabled>Please select the length:</option>
+              <option value="1.5cm">1.5cm</option>
+              <option value="1.0cm">1.0cm</option>
+              <option value="1.1cm">1.1cm</option>
+              <option value="1.2cm">1.2cm</option>
+              <option value="1.3cm">1.3cm</option>
+              <option value="1.4cm">1.4cm</option>
+              <option value="2.0cm">2.0cm</option>
+            </select>
+          </label>
+          <label>
+            列数：
+            <input type="number" id="col-count" step="1" min="5" max="15" />
+          </label>
+          <label>
+            行数：
+            <input type="number" id="row-count" step="1" min="7" max="15" />
+          </label>
+        </div>
+        <div class="config-item" id="artwork-paper-config">
+          <span class="row-labels">作品纸</span>
+          <label>
+            背景图：
+            <input type="file" id="artwork-paper-image-file" />
+            <img id="artwork-paper-image" src="" />
+          </label>
+          <label>
+            页面框线：
+            <input type="color" id="artwork-paper-border-color" />
+          </label>
+          <label>线宽：<input type="number" id="artwork-paper-border-line-width" step="0.05" min="0.1" max="5" />mm</label>
+        </div>
+        <div class="config-item left-and-right-pages-config" id="left-page-config">
+          <span class="row-labels">左页</span>
+          <label><input type="checkbox" id="left-page-subject-is-show" />标题</label>
+          <input type="input" id="left-page-subject" value="复　　习" />
+          <button type="button" class="left-page-subject-set-button">复　　习</button>
+          <button type="button" class="left-page-subject-set-button">在家练习</button>
+          <button type="button" class="left-page-subject-set-button">课堂练习</button>
+          <button type="button" class="left-page-subject-set-button">课后作业</button>
+          <label> <input type="checkbox" id="left-page-name-is-show" />姓名</label>
+          <label> <input type="checkbox" id="left-page-seat-number-is-show" />座号</label>
+          <label>
+            <input type="checkbox" id="left-page-date-is-show" />
+            日期
+            <select id="left-page-date-kind">
+              <option disabled>Please select the kind of date:</option>
+            </select>
+            <input type="date" id="left-page-date" />
+          </label>
+        </div>
+        <div class="config-item left-and-right-pages-config" id="right-page-config">
+          <span class="row-labels">右页</span>
+          <label><input type="checkbox" id="right-page-subject-is-show" />标题</label>
+          <input type="input" id="right-page-subject" value="复　　习" />
+          <button type="button" class="right-page-subject-set-button">复　　习</button>
+          <button type="button" class="right-page-subject-set-button">在家练习</button>
+          <button type="button" class="right-page-subject-set-button">课堂练习</button>
+          <button type="button" class="right-page-subject-set-button">课后作业</button>
+          <label> <input type="checkbox" id="right-page-name-is-show" />姓名</label>
+          <label> <input type="checkbox" id="right-page-seat-number-is-show" />座号</label>
+          <label>
+            <input type="checkbox" id="right-page-date-is-show" />
+            日期
+            <select id="right-page-date-kind">
+              <option disabled>Please select the kind of date:</option>
+            </select>
+            <input type="date" id="right-page-date" />
+          </label>
+        </div>
+        <div class="config-item">
+          <span class="row-labels">操作</span>
+          <button type="button" id="print-button">Print...</button>
+          <button type="button" id="save-as-pdf-button">Save As Pdf...</button>
+          <button type="button" id="export-button">Export...</button>
+          <button type="button" id="import-button">Import...</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

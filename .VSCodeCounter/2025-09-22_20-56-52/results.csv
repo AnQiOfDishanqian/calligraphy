@@ -1,0 +1,33 @@
+"filename", "language", "TypeScript", "JSON", "CSS", "Markdown", "JSON with Comments", "HTML", "XML", "YAML", "JavaScript", "comment", "blank", "total"
+"d:\dishanqian\tech\ts\projects\calligraphy\README.md", "Markdown", 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 1, 3
+"d:\dishanqian\tech\ts\projects\calligraphy\calligraphy.htm", "HTML", 0, 0, 0, 0, 0, 35, 0, 0, 0, 1, 4, 40
+"d:\dishanqian\tech\ts\projects\calligraphy\calligraphyOuter.htm", "HTML", 0, 0, 0, 0, 0, 210, 0, 0, 0, 6, 1, 217
+"d:\dishanqian\tech\ts\projects\calligraphy\dist\assets\DPIHelper-RbqfQo3w.js", "JavaScript", 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 2
+"d:\dishanqian\tech\ts\projects\calligraphy\dist\assets\calligraphy-DAV9-28F.js", "JavaScript", 0, 0, 0, 0, 0, 0, 0, 0, 91, 76, 1, 168
+"d:\dishanqian\tech\ts\projects\calligraphy\dist\assets\index-BVkAbsXm.js", "JavaScript", 0, 0, 0, 0, 0, 0, 0, 0, 97, 3, 19, 119
+"d:\dishanqian\tech\ts\projects\calligraphy\dist\assets\index.es-BgJ5BdVr.js", "JavaScript", 0, 0, 0, 0, 0, 0, 0, 0, 6, 12, 1, 19
+"d:\dishanqian\tech\ts\projects\calligraphy\dist\assets\purify.es-aGzT-_H7.js", "JavaScript", 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 1, 3
+"d:\dishanqian\tech\ts\projects\calligraphy\dist\calligraphy.html", "HTML", 0, 0, 0, 0, 0, 36, 0, 0, 0, 1, 4, 41
+"d:\dishanqian\tech\ts\projects\calligraphy\dist\calligraphy.svg", "XML", 0, 0, 0, 0, 0, 0, 55, 0, 0, 0, 1, 56
+"d:\dishanqian\tech\ts\projects\calligraphy\dist\calligraphyOuter.css", "CSS", 0, 0, 165, 0, 0, 0, 0, 0, 0, 15, 20, 200
+"d:\dishanqian\tech\ts\projects\calligraphy\dist\index.html", "HTML", 0, 0, 0, 0, 0, 211, 0, 0, 0, 7, 2, 220
+"d:\dishanqian\tech\ts\projects\calligraphy\package.json", "JSON", 0, 22, 0, 0, 0, 0, 0, 0, 0, 0, 1, 23
+"d:\dishanqian\tech\ts\projects\calligraphy\pnpm-lock.yaml", "YAML", 0, 0, 0, 0, 0, 0, 0, 649, 0, 0, 180, 829
+"d:\dishanqian\tech\ts\projects\calligraphy\public\calligraphy.svg", "XML", 0, 0, 0, 0, 0, 0, 55, 0, 0, 0, 1, 56
+"d:\dishanqian\tech\ts\projects\calligraphy\public\calligraphyOuter.css", "CSS", 0, 0, 165, 0, 0, 0, 0, 0, 0, 15, 20, 200
+"d:\dishanqian\tech\ts\projects\calligraphy\src\DPIHelper.ts", "TypeScript", 29, 0, 0, 0, 0, 0, 0, 0, 0, 1, 9, 39
+"d:\dishanqian\tech\ts\projects\calligraphy\src\blobHelper.ts", "TypeScript", 24, 0, 0, 0, 0, 0, 0, 0, 0, 1, 5, 30
+"d:\dishanqian\tech\ts\projects\calligraphy\src\calligraphy.ts", "TypeScript", 50, 0, 0, 0, 0, 0, 0, 0, 0, 2, 9, 61
+"d:\dishanqian\tech\ts\projects\calligraphy\src\calligraphyOuterMessage.ts", "TypeScript", 24, 0, 0, 0, 0, 0, 0, 0, 0, 2, 7, 33
+"d:\dishanqian\tech\ts\projects\calligraphy\src\config-area.ts", "TypeScript", 957, 0, 0, 0, 0, 0, 0, 0, 0, 33, 174, 1164
+"d:\dishanqian\tech\ts\projects\calligraphy\src\config.ts", "TypeScript", 187, 0, 0, 0, 0, 0, 0, 0, 0, 23, 39, 249
+"d:\dishanqian\tech\ts\projects\calligraphy\src\dateHelper.ts", "TypeScript", 24, 0, 0, 0, 0, 0, 0, 0, 0, 3, 9, 36
+"d:\dishanqian\tech\ts\projects\calligraphy\src\edit-area.ts", "TypeScript", 292, 0, 0, 0, 0, 0, 0, 0, 0, 52, 55, 399
+"d:\dishanqian\tech\ts\projects\calligraphy\src\imageHelper.ts", "TypeScript", 30, 0, 0, 0, 0, 0, 0, 0, 0, 7, 7, 44
+"d:\dishanqian\tech\ts\projects\calligraphy\src\importHelper.ts", "TypeScript", 19, 0, 0, 0, 0, 0, 0, 0, 0, 1, 8, 28
+"d:\dishanqian\tech\ts\projects\calligraphy\src\main.ts", "TypeScript", 4, 0, 0, 0, 0, 0, 0, 0, 0, 1, 3, 8
+"d:\dishanqian\tech\ts\projects\calligraphy\src\messageBridge.ts", "TypeScript", 27, 0, 0, 0, 0, 0, 0, 0, 0, 15, 9, 51
+"d:\dishanqian\tech\ts\projects\calligraphy\src\pdfHelper.ts", "TypeScript", 145, 0, 0, 0, 0, 0, 0, 0, 0, 15, 29, 189
+"d:\dishanqian\tech\ts\projects\calligraphy\tsconfig.json", "JSON with Comments", 0, 0, 0, 0, 21, 0, 0, 0, 0, 4, 3, 28
+"d:\dishanqian\tech\ts\projects\calligraphy\vite.config.ts", "TypeScript", 22, 0, 0, 0, 0, 0, 0, 0, 0, 3, 5, 30
+"Total", "-", 1834, 22, 330, 2, 21, 492, 110, 649, 197, 299, 629, 4585

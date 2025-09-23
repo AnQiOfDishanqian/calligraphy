@@ -1,0 +1,22 @@
+{
+  "name": "calligraphy",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "echo Available for Windows only. If you are using MacOs, change this line. && tsc && ren calligraphy.htm calligraphy.html & ren calligraphyOuter.htm calligraphyOuter.html & vite build --emptyOutDir && ren calligraphy.html calligraphy.htm && ren calligraphyOuter.html calligraphyOuter.htm && ren dist\\calligraphy.html calligraphy.htm && ren dist\\calligraphyOuter.html calligraphyOuter.htm && echo Please edit the *.htm files in the dist directory and replace '\"/assets/' with '\"./assets/'. && start \"\" notepad dist\\calligraphy.htm  && start \"\" notepad dist\\calligraphyOuter.htm",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/html2canvas": "^1.0.0",
+    "@types/jspdf": "^2.0.0",
+    "@types/node": "^24.5.2",
+    "typescript": "~5.8.3",
+    "vite": "^7.1.2"
+  },
+  "dependencies": {
+    "html2canvas": "^1.4.1",
+    "jspdf": "^3.0.3"
+  }
+}
